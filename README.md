@@ -7,12 +7,13 @@ such as AWS Lambda.
 
 ```python
 from process_pool import ProcessPool
+from time import sleep
 
 N = 3
 
 pool = ProcessPool(N)
 for i in range(N):
-	pool.append(func=sum, args=[i*i for i in range(10**3)])
+	pool.append(func=sleep, args=[i])
 pool.run()
 ```
 
