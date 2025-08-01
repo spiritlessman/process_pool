@@ -76,7 +76,7 @@ class ProcessPool:
 			will be set to a number of cores in current system. Defaults to None.
 		"""
 		self.processes = processes
-		self.work_list: list[list[Callable, list | None, dict[str, Any]]] = list()
+		self.work_list: list[list[Callable, list, dict[str, Any]]] = list()
 
 	@staticmethod
 	def _apply_args(
